@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Make table horizontally scrollable on small screens */
+.table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* smooth scrolling on mobile */
+}
+
+/* Optional: make table cells not shrink too much */
+.table-wrapper table {
+  min-width: 700px; /* adjust based on your table content */
+}
+
+/* Optional: adjust font-size for mobile */
+@media (max-width: 640px) {
+  .table-wrapper table td,
+  .table-wrapper table th {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
